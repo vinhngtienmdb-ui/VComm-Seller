@@ -1,0 +1,73 @@
+{
+  "hash": "01ec9d9e",
+  "configHash": "091be55f",
+  "lockfileHash": "d05828a2",
+  "browserHash": "7da8dcfb",
+  "optimized": {
+    "react": {
+      "src": "../../../vcomm-ecommerce/node_modules/react/index.js",
+      "file": "react.js",
+      "fileHash": "bb7d7425",
+      "needsInterop": true
+    },
+    "react-dom": {
+      "src": "../../../vcomm-ecommerce/node_modules/react-dom/index.js",
+      "file": "react-dom.js",
+      "fileHash": "6116c774",
+      "needsInterop": true
+    },
+    "react/jsx-dev-runtime": {
+      "src": "../../../vcomm-ecommerce/node_modules/react/jsx-dev-runtime.js",
+      "file": "react_jsx-dev-runtime.js",
+      "fileHash": "842d2ad8",
+      "needsInterop": true
+    },
+    "react/jsx-runtime": {
+      "src": "../../../vcomm-ecommerce/node_modules/react/jsx-runtime.js",
+      "file": "react_jsx-runtime.js",
+      "fileHash": "9b913f7f",
+      "needsInterop": true
+    },
+    "@supabase/supabase-js": {
+      "src": "../../../vcomm-ecommerce/node_modules/@supabase/supabase-js/dist/index.mjs",
+      "file": "@supabase_supabase-js.js",
+      "fileHash": "6c838b49",
+      "needsInterop": false
+    },
+    "lucide-react": {
+      "src": "../../../vcomm-ecommerce/node_modules/lucide-react/dist/esm/lucide-react.js",
+      "file": "lucide-react.js",
+      "fileHash": "591145b7",
+      "needsInterop": false
+    },
+    "react-dom/client": {
+      "src": "../../../vcomm-ecommerce/node_modules/react-dom/client.js",
+      "file": "react-dom_client.js",
+      "fileHash": "59678c6d",
+      "needsInterop": true
+    },
+    "react-router-dom": {
+      "src": "../../../vcomm-ecommerce/node_modules/react-router-dom/dist/index.mjs",
+      "file": "react-router-dom.js",
+      "fileHash": "21fc80f5",
+      "needsInterop": false
+    },
+    "sonner": {
+      "src": "../../../vcomm-ecommerce/node_modules/sonner/dist/index.mjs",
+      "file": "sonner.js",
+      "fileHash": "f1d1a7a0",
+      "needsInterop": false
+    }
+  },
+  "chunks": {
+    "chunk-46WNX62U": {
+      "file": "chunk-46WNX62U.js"
+    },
+    "chunk-FLTM67SQ": {
+      "file": "chunk-FLTM67SQ.js"
+    },
+    "chunk-G3PMV62Z": {
+      "file": "chunk-G3PMV62Z.js"
+    }
+  }
+}
