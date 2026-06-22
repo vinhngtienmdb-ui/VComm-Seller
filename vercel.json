@@ -1,10 +1,6 @@
 {
   "rewrites": [
     {
-      "source": "/api/erp/:path*",
-      "destination": "/api/erp.js"
-    },
-    {
       "source": "/api/gemini/:path*",
       "destination": "https://erp.vcomm.vn/api/gemini/:path*"
     },
