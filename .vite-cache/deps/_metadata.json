@@ -7,55 +7,55 @@
     "react": {
       "src": "../../../vcomm-ecommerce/node_modules/react/index.js",
       "file": "react.js",
-      "fileHash": "bb7d7425",
+      "fileHash": "fc60b454",
       "needsInterop": true
     },
     "react-dom": {
       "src": "../../../vcomm-ecommerce/node_modules/react-dom/index.js",
       "file": "react-dom.js",
-      "fileHash": "6116c774",
+      "fileHash": "76088513",
       "needsInterop": true
     },
     "react/jsx-dev-runtime": {
       "src": "../../../vcomm-ecommerce/node_modules/react/jsx-dev-runtime.js",
       "file": "react_jsx-dev-runtime.js",
-      "fileHash": "842d2ad8",
+      "fileHash": "855aa6a4",
       "needsInterop": true
     },
     "react/jsx-runtime": {
       "src": "../../../vcomm-ecommerce/node_modules/react/jsx-runtime.js",
       "file": "react_jsx-runtime.js",
-      "fileHash": "9b913f7f",
+      "fileHash": "185944e8",
       "needsInterop": true
     },
     "@supabase/supabase-js": {
       "src": "../../../vcomm-ecommerce/node_modules/@supabase/supabase-js/dist/index.mjs",
       "file": "@supabase_supabase-js.js",
-      "fileHash": "6c838b49",
+      "fileHash": "f90b04b7",
       "needsInterop": false
     },
     "lucide-react": {
       "src": "../../../vcomm-ecommerce/node_modules/lucide-react/dist/esm/lucide-react.js",
       "file": "lucide-react.js",
-      "fileHash": "591145b7",
+      "fileHash": "25d9bfd8",
       "needsInterop": false
     },
     "react-dom/client": {
       "src": "../../../vcomm-ecommerce/node_modules/react-dom/client.js",
       "file": "react-dom_client.js",
-      "fileHash": "59678c6d",
+      "fileHash": "cf7e912a",
       "needsInterop": true
     },
     "react-router-dom": {
       "src": "../../../vcomm-ecommerce/node_modules/react-router-dom/dist/index.mjs",
       "file": "react-router-dom.js",
-      "fileHash": "21fc80f5",
+      "fileHash": "41c13065",
       "needsInterop": false
     },
     "sonner": {
       "src": "../../../vcomm-ecommerce/node_modules/sonner/dist/index.mjs",
       "file": "sonner.js",
-      "fileHash": "f1d1a7a0",
+      "fileHash": "099928cd",
       "needsInterop": false
     }
   },
