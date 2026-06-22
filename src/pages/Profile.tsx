@@ -308,13 +308,50 @@ const Profile = () => {
                 </div>
              </div>
              <button 
-                onClick={() => {
-                   import("../services/erp").then(m => {
-                      if (!user?.uid) return;
-                      // Update UI speculatively, this would need an API function for true updating
-                      setWallets(prev => ({...prev, vXu: prev.vXu + 100}));
-                      alert("Nhận thành công 100 V-Xu!");
-                   });
+                onClick={async () => {
+                   if (!user?.uid) return;
+                   const uid = user.userId || user.uid;
+                   try {
+                      const { supabase } = await import("../lib/supabase");
+                      
+                      // 1. Fetch current user row from Supabase
+                      const { data: userRow, error: fetchError } = await supabase
+                         .from('users')
+                         .select('*')
+                         .eq('id', uid)
+                         .maybeSingle();
+                         
+                      if (fetchError) throw fetchError;
+                      if (!userRow) {
+                         alert("Không tìm thấy thông tin tài khoản trên hệ thống ERP.");
+                         return;
+                      }
+                      
+                      const userData = userRow.data || {};
+                      const currentPoints = Number(userData.points || 0);
+                      const updatedData = { 
+                         ...userData, 
+                         points: currentPoints + 10 // 10 points = 100 V-Xu
+                      };
+                      
+                      // 2. Update points in Supabase users table
+                      const { error: updateError } = await supabase
+                         .from('users')
+                         .update({ 
+                            data: updatedData, 
+                            updated_at: new Date().toISOString() 
+                         })
+                         .eq('id', uid);
+                         
+                      if (updateError) throw updateError;
+                      
+                      // 3. Update local wallets state to reflect in UI
+                      setWallets(prev => ({ ...prev, vXu: (currentPoints + 10) * 10 }));
+                      alert("Điểm danh thành công! Nhận thành công 100 V-Xu.");
+                   } catch (err: any) {
+                      console.error("Lỗi điểm danh:", err);
+                      alert("Điểm danh thất bại. Vui lòng thử lại sau.");
+                   }
                 }}
                 className="bg-[#ee4d2d] text-white px-4 py-2 rounded-sm text-sm font-bold shadow-sm hover:bg-orange-600 transition"
              >
