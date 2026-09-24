@@ -30,7 +30,7 @@ const Home = () => {
   useEffect(() => {
     if (searchQuery.trim()) {
       setLoadingSemantic(true);
-      fetch("http://localhost:3000/api/gemini/vector-search", {
+      fetch("/api/gemini/vector-search", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ query: searchQuery })

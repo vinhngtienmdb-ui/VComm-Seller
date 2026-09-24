@@ -13,7 +13,8 @@ import {
   Award, 
   TrendingUp, 
   Sparkles,
-  HelpCircle
+  HelpCircle,
+  CheckCircle
 } from "lucide-react";
 
 const Register = () => {

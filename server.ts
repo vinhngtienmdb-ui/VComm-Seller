@@ -8,7 +8,7 @@ const __dirname = path.dirname(__filename);
 
 async function startServer() {
   const app = express();
-  const PORT = process.env.PORT ? Number(process.env.PORT) : 3003;
+  const PORT = process.env.PORT ? Number(process.env.PORT) : 3004;
 
   app.use(express.json());
 
@@ -338,8 +338,8 @@ async function startServer() {
     }, 400);
   });
 
-  // === Seller Proxy Routes → ERP Central Server (port 3000) ===
-  const ERP_BASE = 'http://localhost:3000';
+  // === Seller Proxy Routes → Core Backend Server (port 5000) ===
+  const ERP_BASE = process.env.CORE_BACKEND_URL || 'http://localhost:5000';
 
   const proxyToERP = async (req: any, res: any, targetPath: string, method: string = 'GET') => {
     try {
